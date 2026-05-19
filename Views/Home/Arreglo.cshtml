@@ -1,0 +1,32 @@
+﻿@model Ejercicios_RP.Models.ArregloModel
+
+<h2>Programa 4 - Arreglo Aleatorio</h2>
+
+<a href="/Home/Arreglo" class="btn btn-success">
+    Generar Nuevos Números
+</a>
+
+<br />
+<br />
+
+@foreach (var n in Model.Numeros)
+{
+    <span style="border:1px solid black;
+        padding:5px;
+        margin:2px;">
+        @n
+    </span>
+}
+
+<br />
+<br />
+
+<h3>Resultados</h3>
+
+<p><strong>Suma:</strong> @Model.Suma</p>
+
+<p><strong>Promedio:</strong> @Model.Promedio</p>
+
+<p><strong>Moda:</strong> @Model.Moda</p>
+
+<p><strong>Mediana:</strong> @Model.Mediana</p>

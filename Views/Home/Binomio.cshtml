@@ -1,0 +1,35 @@
+﻿@model Ejercicios_RP.Models.BinomioModel
+
+<h2>Programa 3 - Binomio</h2>
+
+<form method="post">
+
+    <label>a:</label>
+    <input asp-for="a" class="form-control" />
+
+    <label>b:</label>
+    <input asp-for="b" class="form-control" />
+
+    <label>x:</label>
+    <input asp-for="x" class="form-control" />
+
+    <label>y:</label>
+    <input asp-for="y" class="form-control" />
+
+    <label>n:</label>
+    <input asp-for="n" class="form-control" />
+
+    <br />
+
+    <button type="submit" class="btn btn-primary">
+        Calcular
+    </button>
+
+</form>
+
+@if (Model != null)
+{
+    <h3>Resultado:</h3>
+
+    <p>@Model.Resultado</p>
+}

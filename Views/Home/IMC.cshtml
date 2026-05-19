@@ -1,0 +1,34 @@
+﻿@model Ejercicios_RP.Models.ImcModel
+
+<h1>Calculadora IMC</h1>
+
+<form method="post">
+
+    <label>Peso:</label>
+    <input type="number" step="0.01" asp-for="Peso" required />
+
+    <br />
+    <br />
+
+    <label>Altura:</label>
+    <input type="number" step="0.01" asp-for="Altura" required />
+
+    <br />
+    <br />
+
+    <button type="submit">
+        Calcular
+    </button>
+
+</form>
+
+@if (Model != null && Model.Resultado > 0)
+{
+    <hr />
+
+    <h2>IMC: @Model.Resultado.ToString("0.00")</h2>
+
+    <h2>@Model.Clasificacion</h2>
+
+    <img src="@Model.Imagen" width="300" />
+}

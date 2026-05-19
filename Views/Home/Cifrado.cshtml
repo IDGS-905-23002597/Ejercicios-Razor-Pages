@@ -1,0 +1,36 @@
+﻿@model Ejercicios_RP.Models.CifradoModel
+
+<h1>Cifrado César</h1>
+
+<form method="post">
+
+    <label>Mensaje:</label>
+    <input type="text" asp-for="Mensaje" required />
+
+    <br />
+    <br />
+
+    <label>Valor N:</label>
+    <input type="number" asp-for="N" required />
+
+    <br />
+    <br />
+
+    <button type="submit" name="accion" value="Codificar">
+        Codificar
+    </button>
+
+    <button type="submit" name="accion" value="Decodificar">
+        Decodificar
+    </button>
+
+</form>
+
+@if (Model != null && Model.Resultado != null)
+{
+    <hr />
+
+    <h2>Resultado:</h2>
+
+    <h3>@Model.Resultado</h3>
+}
